@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+        <style>
+             
+        .flex-row {
+            display: flex;                  
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            gap: 16px;
+            padding: 16px;
+            background-color: #f1f5f9;
+        }
+        .flex-item {
+            padding: 20px;
+            background-color: red;
+            color: #111827;
+            border: 2px solid #1e40af;
+            border-radius: 8px;             
+            justify-content: center;
+            width: 600px; 
+            height: 400px;
+        }
+        .interactive-item {
+            transition: transform 0.3s ease;
+            padding: 20px;
+            background-color: green;
+            border: 2px solid black;
+            border-radius: 8px;
+            justify-content: center;
+            align-items: center;
+            width:600px;
+            height: 400px;
+        }
+        .interactive-item:hover {
+            transform: scale(1.1);
+            background-color: yellow;
+        }
+        @media (max-width: 768px) {
+            .flex-row {
+                flex-direction: column;
+                align-items: stretch;    
+            }                
+            }
+        
+    </style>
+<body>
+    <div class="flex-row">
+        <div class="flex-item"><h1>Hello all!</h1></div>
+        <div class="flex-item"> <h1>Welcome to my website.</h1></div>
+        <div class="interactive-item">
+            <img src="DocumentsandImages/dice.jpg" width="600px" height="400px" alt="Dice Image">
+        
+        </div>
+</body>
+</html>
